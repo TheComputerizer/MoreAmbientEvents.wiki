@@ -1,0 +1,1 @@
+The wiki for this fork has not been set up yet. To learn how to use the mod, you can refer to the [original wiki](https://github.com/Daedalus1400/AmbientEvents/wiki) for now
